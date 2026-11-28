@@ -11,13 +11,13 @@ import {
 
 function HeroSection() {
 
-  // Three background images
+  // Hero images are served from Vite's public asset root.
   const slides = [
-    '/public/homepage-3.png',
-    '/public/pharmaceutical.jpg',
-    '/public/spm-automation.jpg',
-    '/public/textile-machinery.jpg',
-  ]
+    'homepage-3.png',
+    'pharmaceutical.jpg',
+    'spm-automation.jpg',
+    'textile-machinery.jpg',
+  ].map((image) => `${import.meta.env.BASE_URL}${image}`)
 
   // Current image index
   const [currentSlide, setCurrentSlide] = useState(0)
