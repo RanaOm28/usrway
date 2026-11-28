@@ -8,6 +8,7 @@ import HeroSection from './components/home/HeroSection'
 import Footer from './components/common/Footer'
 import ContactModal from './components/common/ContactModal'
 import WhatWeOffer from './components/home/WhatWeOffer'
+import ManufacturingProcess from './components/home/ManufacturingProcess'
 import Pharmaceutical from './components/home/industries/Pharmaceutical'
 import PlasticWoven from './components/home/industries/PlasticWoven'
 import SpmAutomation from './components/home/industries/SpmAutomation'
@@ -48,6 +49,7 @@ function App() {
       <main>
         <HeroSection />
         <WhatWeOffer />
+        <ManufacturingProcess />
         <AboutSection />
         <ContactSection />
       </main>

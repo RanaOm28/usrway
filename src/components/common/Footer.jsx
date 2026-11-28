@@ -74,22 +74,23 @@ function Footer() {
 
           <div>
             <h2 className="text-sm font-bold uppercase tracking-[0.18em] text-blue-300">
-              Registered Office
+              Locations & Direct Contact
             </h2>
 
             <div className="mt-6 space-y-5 text-sm leading-7 text-white/65">
               <div className="flex items-start gap-3">
                 <MapPin size={18} className="mt-1 shrink-0 text-blue-400" />
                 <address className="not-italic">
+                  <span className="block font-semibold text-white/80">Registered Office · M/S USRWAY</span>
                   E/52, Mayur Park Building, B/h Park Vallabh,
-                  Kaliganj, Ahmedabad - 380019, Gujarat, India
+                  Kaligam, Ahmedabad - 380019, Gujarat, India
                 </address>
               </div>
 
               <div className="flex items-start gap-3">
                 <MapPin size={18} className="mt-1 shrink-0 text-blue-400" />
                 <address className="not-italic">
-                  <span className="block font-semibold text-white/80">Manufacturing Workshop</span>
+                  <span className="block font-semibold text-white/80">Manufacturing Workshop (Vatva GIDC) · M/S USRWAY (Works)</span>
                   1, Shukham Estate, Nr. Vatva Railway Bridge,
                   Behind Ambica Estate, Vatva GIDC,
                   Ahmedabad - 382445, Gujarat, India

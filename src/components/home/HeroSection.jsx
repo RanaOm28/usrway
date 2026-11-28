@@ -13,9 +13,10 @@ function HeroSection() {
 
   // Three background images
   const slides = [
-    '/homepage-3.png',
-    '/homepage-1.jpg',
-    '/homepage-2.png',
+    '/public/homepage-3.png',
+    '/public/pharmaceutical.jpg',
+    '/public/spm-automation.jpg',
+    '/public/textile-machinery.jpg',
   ]
 
   // Current image index
@@ -68,7 +69,7 @@ function HeroSection() {
 
       {/* HERO CONTENT */}
 
-      <div className="relative z-10 mx-auto flex min-h-screen max-w-[1480px] items-center px-7 pb-16 pt-60 md:px-10 lg:px-16">
+      <div className="relative z-10 flex min-h-screen w-full items-center px-7 pb-16 pt-60 md:px-10 lg:px-16">
 
         <div className="max-w-[760px]">
 
