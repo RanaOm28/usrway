@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>USRWAY</title>
+    <script>
+      (function () {
+        const pathname = window.location.pathname.replace(/\/+/g, '/')
+        const knownRoutes = [
+          '/industries/pharmaceutical',
+          '/industries/plastic-woven',
+          '/industries/spm-automation',
+          '/industries/textile',
+        ]
+
+        const matchedRoute = knownRoutes.find((route) =>
+          pathname === route || pathname.startsWith(route + '/')
+        )
+
+        if (!matchedRoute) {
+          window.location.replace(window.location.origin + window.location.pathname.replace(/\/[^/]*$/, '/') + '#/')
+          return
+        }
+
+        const routeIndex = pathname.indexOf(matchedRoute)
+        const basePath = routeIndex > 0
+          ? pathname.slice(0, routeIndex).replace(/\/$/, '')
+          : ''
+
+        window.location.replace(
+          window.location.origin +
+          basePath +
+          '/?base=' +
+          encodeURIComponent(basePath) +
+          '&route=' +
+          encodeURIComponent(matchedRoute) +
+          window.location.search +
+          window.location.hash
+        )
+      })()
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -7,6 +7,21 @@
     <title>USRWAY | Industrial Engineering Solutions</title>
   </head>
   <body>
+    <script>
+      (function () {
+git        const parameters = new URLSearchParams(window.location.search)
+        const basePath = parameters.get('base') || ''
+        const route = parameters.get('route')
+
+        if (route) {
+          window.history.replaceState(
+            null,
+            '',
+            basePath + route + window.location.hash
+          )
+        }
+      })()
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
