@@ -51,12 +51,12 @@ function Navbar() {
 
   return (
     <header className="absolute inset-x-0 top-0 z-50 w-full">
-      <nav className="glass-navbar flex w-full items-center justify-between px-4 py-2 md:px-10 md:py-3">
+      <nav className="glass-navbar flex w-full items-center justify-between px-2 py-2 md:px-10 md:py-3">
         <a href="#home" className="flex shrink-0 items-center lg:mr-[100px]">
           <img
             src="/usrway.png"
             alt="USRWAY Logo"
-            className="h-18 w-auto max-w-[260px] object-contain px-20 md:h-20"
+            className="h-[72px] w-auto max-w-[220px] object-contain md:h-20 md:max-w-[260px]"
           />
         </a>
 
