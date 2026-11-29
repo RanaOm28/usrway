@@ -9,7 +9,6 @@ import {
 
 const industries = [
   {
-    number: '01',
     title: 'Pharmaceutical',
     subtitle: 'Machinery',
     icon: FlaskConical,
@@ -30,7 +29,6 @@ const industries = [
   },
 
   {
-    number: '02',
     title: 'Plastic & Woven',
     subtitle: 'Machinery',
     icon: Factory,
@@ -51,7 +49,6 @@ const industries = [
   },
 
   {
-    number: '03',
     title: 'SPM & Industrial',
     subtitle: 'Automation',
     icon: Workflow,
@@ -72,7 +69,6 @@ const industries = [
   },
 
   {
-    number: '04',
     title: 'Textile',
     subtitle: 'Machinery',
     icon: Shirt,
@@ -154,7 +150,7 @@ function WhatWeOffer() {
             return (
 
               <article
-                key={industry.number}
+                key={industry.title}
                 className="group relative h-[480px] overflow-hidden rounded-2xl bg-gray-900 md:h-[540px]"
               >
 
@@ -177,12 +173,6 @@ function WhatWeOffer() {
                   {/* TOP AREA */}
 
                   <div className="flex items-center justify-between">
-
-                    <span className="text-sm font-semibold tracking-[0.2em] text-white/80">
-
-                      {industry.number}
-
-                    </span>
 
                     <div className="flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-white/10 text-white backdrop-blur-md transition duration-300 group-hover:border-blue-400 group-hover:bg-blue-600">
 
@@ -240,11 +230,8 @@ function WhatWeOffer() {
 
                             <li
                               key={solution}
-                              className="flex items-center gap-2 text-xs text-white/90"
+                              className="text-xs text-white/90"
                             >
-
-                              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-blue-400" />
-
                               {solution}
 
                             </li>

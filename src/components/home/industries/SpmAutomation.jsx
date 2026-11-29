@@ -2,10 +2,10 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Cpu, Gauge, Settings
 import { openContactForm } from '../../common/openContactForm'
 
 const solutions = [
-  { number: '01', title: 'Special Purpose Machines', description: 'Purpose-designed machinery built for a single operation or a complete application-specific production process.', icon: Settings },
-  { number: '02', title: 'Customized Machinery', description: 'Custom-built equipment developed around component design, cycle time, process, and plant constraints.', icon: Cpu },
-  { number: '03', title: 'Industrial Automation Systems', description: 'Integrated automation that improves accuracy, repeatability, safety, and production efficiency.', icon: Workflow },
-  { number: '04', title: 'Custom Engineering Projects', description: 'End-to-end engineering support from requirement study and design through fabrication and commissioning.', icon: Gauge },
+  { title: 'Special Purpose Machines', description: 'Purpose-designed machinery built for a single operation or a complete application-specific production process.', icon: Settings },
+  { title: 'Customized Machinery', description: 'Custom-built equipment developed around component design, cycle time, process, and plant constraints.', icon: Cpu },
+  { title: 'Industrial Automation Systems', description: 'Integrated automation that improves accuracy, repeatability, safety, and production efficiency.', icon: Workflow },
+  { title: 'Custom Engineering Projects', description: 'End-to-end engineering support from requirement study and design through fabrication and commissioning.', icon: Gauge },
 ]
 
 const features = [
@@ -23,7 +23,7 @@ function SpmAutomation() {
         <div className="relative mx-auto flex min-h-[650px] max-w-7xl items-center px-6 py-24 md:px-12 lg:px-16">
           <div className="max-w-3xl">
             <a href="/" className="mb-12 inline-flex items-center gap-2 text-sm font-medium text-white/70 hover:text-white"><ArrowLeft size={17} /> Back to Home</a>
-            <div className="mb-6 flex items-center gap-3"><span className="h-[2px] w-10 bg-blue-500" /><p className="text-xs font-bold uppercase tracking-[0.25em] text-blue-300">Industrial Solutions / 03</p></div>
+            <div className="mb-6 flex items-center gap-3"><span className="h-[2px] w-10 bg-blue-500" /><p className="text-xs font-bold uppercase tracking-[0.25em] text-blue-300">Industrial Solutions</p></div>
             <h1 className="text-5xl font-semibold leading-[1.1] text-white md:text-7xl lg:text-8xl">SPM & Industrial<span className="mt-2 block font-serif italic text-blue-400">Automation</span></h1>
             <p className="mt-8 max-w-2xl text-base leading-8 text-white/75 md:text-lg">Customized Special Purpose Machines and automation projects designed around specific manufacturing requirements.</p>
             <div className="mt-10 flex flex-wrap gap-4">
@@ -57,8 +57,8 @@ function SpmAutomation() {
             {solutions.map((item) => {
               const Icon = item.icon
               return (
-                <article key={item.number} className="group rounded-2xl border border-gray-200 bg-white p-8 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-xl md:p-10">
-                  <div className="flex items-start justify-between"><span className="text-sm font-bold tracking-widest text-blue-600">{item.number}</span><div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white"><Icon size={26} /></div></div>
+                <article key={item.title} className="group rounded-2xl border border-gray-200 bg-white p-8 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-xl md:p-10">
+                  <div className="flex items-start justify-end"><div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white"><Icon size={26} /></div></div>
                   <h3 className="mt-10 text-2xl font-semibold text-gray-900">{item.title}</h3><p className="mt-4 text-sm leading-7 text-gray-600">{item.description}</p>
                   <button type="button" onClick={() => openContactForm(`SPM & Industrial Automation - ${item.title}`)} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-blue-700 transition group-hover:gap-4">Enquire Now <ArrowRight size={17} /></button>
                 </article>

@@ -2,10 +2,10 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, ClipboardCheck, Sett
 import { openContactForm } from '../../common/openContactForm'
 
 const solutions = [
-  { number: '01', title: 'Technorama Machine Spares', description: 'Replacement parts and components for Technorama textile machinery and testing applications.', icon: Wrench },
-  { number: '02', title: 'Hanging Test Machine Parts', description: 'Spares and components for hanging test machines used in textile laboratory environments.', icon: Settings },
-  { number: '03', title: 'Lab UTM Machine Parts', description: 'Parts and components for laboratory universal testing machines and textile testing equipment.', icon: ClipboardCheck },
-  { number: '04', title: 'Yanjay Lab Testing Machine Parts', description: 'Application-specific parts for Yanjay laboratory testing equipment and industrial textile use.', icon: Shirt },
+  { title: 'Technorama Machine Spares', description: 'Replacement parts and components for Technorama textile machinery and testing applications.', icon: Wrench },
+  { title: 'Hanging Test Machine Parts', description: 'Spares and components for hanging test machines used in textile laboratory environments.', icon: Settings },
+  { title: 'Lab UTM Machine Parts', description: 'Parts and components for laboratory universal testing machines and textile testing equipment.', icon: ClipboardCheck },
+  { title: 'Yanjay Lab Testing Machine Parts', description: 'Application-specific parts for Yanjay laboratory testing equipment and industrial textile use.', icon: Shirt },
 ]
 
 const features = [
@@ -23,7 +23,7 @@ function TextileMachinery() {
         <div className="relative mx-auto flex min-h-[650px] max-w-7xl items-center px-6 py-24 md:px-12 lg:px-16">
           <div className="max-w-3xl">
             <a href="/" className="mb-12 inline-flex items-center gap-2 text-sm font-medium text-white/70 hover:text-white"><ArrowLeft size={17} /> Back to Home</a>
-            <div className="mb-6 flex items-center gap-3"><span className="h-[2px] w-10 bg-blue-500" /><p className="text-xs font-bold uppercase tracking-[0.25em] text-blue-300">Industrial Solutions / 04</p></div>
+            <div className="mb-6 flex items-center gap-3"><span className="h-[2px] w-10 bg-blue-500" /><p className="text-xs font-bold uppercase tracking-[0.25em] text-blue-300">Industrial Solutions</p></div>
             <h1 className="text-5xl font-semibold leading-[1.1] text-white md:text-7xl lg:text-8xl">Textile<span className="mt-2 block font-serif italic text-blue-400">Machinery</span></h1>
             <p className="mt-8 max-w-2xl text-base leading-8 text-white/75 md:text-lg">Specialized textile machinery spare parts and components for laboratory testing equipment and industrial textile applications.</p>
             <div className="mt-10 flex flex-wrap gap-4">
@@ -45,7 +45,7 @@ function TextileMachinery() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-16 max-w-3xl"><p className="text-xs font-bold uppercase tracking-[0.25em] text-blue-700">What We Offer</p><h2 className="mt-5 text-4xl font-semibold leading-tight text-gray-900 md:text-6xl">Textile machinery parts <span className="block font-serif italic text-blue-700">& components.</span></h2><p className="mt-6 text-base leading-8 text-gray-600">Explore spare parts and replacement components for textile laboratory and testing machinery.</p></div>
           <div className="grid gap-6 md:grid-cols-2">
-            {solutions.map((item) => { const Icon = item.icon; return <article key={item.number} className="group rounded-2xl border border-gray-200 bg-white p-8 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-xl md:p-10"><div className="flex items-start justify-between"><span className="text-sm font-bold tracking-widest text-blue-600">{item.number}</span><div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white"><Icon size={26} /></div></div><h3 className="mt-10 text-2xl font-semibold text-gray-900">{item.title}</h3><p className="mt-4 text-sm leading-7 text-gray-600">{item.description}</p><button type="button" onClick={() => openContactForm(`Textile Machinery - ${item.title}`)} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-blue-700 transition group-hover:gap-4">Enquire Now <ArrowRight size={17} /></button></article> })}
+            {solutions.map((item) => { const Icon = item.icon; return <article key={item.title} className="group rounded-2xl border border-gray-200 bg-white p-8 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-xl md:p-10"><div className="flex items-start justify-end"><div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white"><Icon size={26} /></div></div><h3 className="mt-10 text-2xl font-semibold text-gray-900">{item.title}</h3><p className="mt-4 text-sm leading-7 text-gray-600">{item.description}</p><button type="button" onClick={() => openContactForm(`Textile Machinery - ${item.title}`)} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-blue-700 transition group-hover:gap-4">Enquire Now <ArrowRight size={17} /></button></article> })}
           </div>
         </div>
       </section>

@@ -17,7 +17,6 @@ import { openContactForm } from '../../common/openContactForm'
 
 const solutions = [
   {
-    number: '01',
     title: 'Eye Drop Filling Machines',
     description:
       'Machinery solutions for eye drop liquid filling applications, designed to support accurate and consistent filling processes.',
@@ -25,7 +24,6 @@ const solutions = [
   },
 
   {
-    number: '02',
     title: 'Nasal Spray Filling Machines',
     description:
       'Specialized filling machinery for nasal spray products and pharmaceutical liquid packaging applications.',
@@ -33,7 +31,6 @@ const solutions = [
   },
 
   {
-    number: '03',
     title: 'Glove Leak Tester Machines',
     description:
       'Testing equipment designed to help identify leakage in gloves through dedicated testing procedures.',
@@ -41,7 +38,6 @@ const solutions = [
   },
 
   {
-    number: '04',
     title: 'Pharmaceutical Liquid Filling Machinery',
     description:
       'Machinery solutions for pharmaceutical liquid filling requirements across different manufacturing applications.',
@@ -102,7 +98,7 @@ function Pharmaceutical() {
               <span className="h-[2px] w-10 bg-blue-500" />
 
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-blue-300">
-                Industrial Solutions / 01
+                Industrial Solutions
               </p>
             </div>
 
@@ -303,16 +299,11 @@ function Pharmaceutical() {
               return (
 
                 <article
-                  key={item.number}
+                  key={item.title}
                   className="group rounded-2xl border border-gray-200 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-blue-300 hover:shadow-xl md:p-10"
                 >
 
-                  <div className="flex items-start justify-between">
-
-                    <span className="text-sm font-bold tracking-widest text-blue-600">
-                      {item.number}
-                    </span>
-
+                  <div className="flex items-start justify-end">
                     <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-700 transition group-hover:bg-blue-600 group-hover:text-white">
 
                       <Icon size={26} />

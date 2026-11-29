@@ -130,7 +130,7 @@ function ContactModal() {
               required
               type="tel"
               autoComplete="tel"
-              placeholder="+91 95866 86601"
+              placeholder="+91 XXXXX XXXXX"
               className="mt-2 w-full rounded-xl border border-gray-200 px-4 py-3 font-normal outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
             />
           </label>

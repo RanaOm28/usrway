@@ -13,25 +13,21 @@ import { openContactForm } from '../../common/openContactForm'
 
 const solutions = [
   {
-    number: '01',
     title: 'BCS Machinery',
     description: 'Reliable machinery solutions for BCS applications and industrial production requirements.',
     icon: Factory,
   },
   {
-    number: '02',
     title: 'Back-Closure Machinery',
     description: 'Purpose-built equipment for back-closure production, finishing, and controlled manufacturing processes.',
     icon: ShieldCheck,
   },
   {
-    number: '03',
     title: 'Plastic Industry Machinery',
     description: 'Machinery for plastic processing applications, supporting consistent throughput and operational efficiency.',
     icon: Recycle,
   },
   {
-    number: '04',
     title: 'Woven Manufacturing Machinery',
     description: 'Engineering solutions for woven manufacturing, handling, conversion, and packaging applications.',
     icon: PackageCheck,
@@ -69,7 +65,7 @@ function PlasticWoven() {
             </a>
             <div className="mb-6 flex items-center gap-3">
               <span className="h-[2px] w-10 bg-blue-500" />
-              <p className="text-xs font-bold uppercase tracking-[0.25em] text-blue-300">Industrial Solutions / 02</p>
+              <p className="text-xs font-bold uppercase tracking-[0.25em] text-blue-300">Industrial Solutions</p>
             </div>
             <h1 className="text-5xl font-semibold leading-[1.1] text-white md:text-7xl lg:text-8xl">
               Plastic & Woven
@@ -128,9 +124,8 @@ function PlasticWoven() {
             {solutions.map((item) => {
               const Icon = item.icon
               return (
-                <article key={item.number} className="group rounded-2xl border border-gray-200 bg-white p-8 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-xl md:p-10">
-                  <div className="flex items-start justify-between">
-                    <span className="text-sm font-bold tracking-widest text-blue-600">{item.number}</span>
+                <article key={item.title} className="group rounded-2xl border border-gray-200 bg-white p-8 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-xl md:p-10">
+                  <div className="flex items-start justify-end">
                     <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white"><Icon size={26} /></div>
                   </div>
                   <h3 className="mt-10 text-2xl font-semibold text-gray-900">{item.title}</h3>

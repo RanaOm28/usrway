@@ -10,31 +10,26 @@ import {
 
 const processSteps = [
   {
-    number: '01',
     title: 'Requirement',
     description: 'We understand your product, process, capacity, and production goals.',
     icon: ClipboardCheck,
   },
   {
-    number: '02',
     title: 'Design',
     description: 'Our team develops a practical concept tailored to your application.',
     icon: Ruler,
   },
   {
-    number: '03',
     title: 'Manufacturing',
     description: 'Components are built and assembled with care by our engineering team.',
     icon: Factory,
   },
   {
-    number: '04',
     title: 'Quality Check',
     description: 'The machine is inspected and tested against agreed requirements.',
     icon: CheckCircle2,
   },
   {
-    number: '05',
     title: 'Delivery',
     description: 'Your solution is prepared for delivery, installation, and commissioning.',
     icon: PackageCheck,
@@ -109,7 +104,7 @@ function ManufacturingProcess() {
 
               return (
                 <li
-                  key={step.number}
+                  key={step.title}
                   className={`transition-all duration-700 ${
                     isVisible
                       ? 'translate-y-0 opacity-100'
@@ -122,14 +117,8 @@ function ManufacturingProcess() {
                       <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border border-blue-100 bg-blue-50 text-blue-700 transition duration-300 group-hover:border-blue-600 group-hover:bg-blue-600 group-hover:text-white group-hover:shadow-[0_8px_24px_rgba(37,99,235,0.25)]">
                         <Icon size={28} strokeWidth={1.7} />
                       </div>
-                      <span className="font-mono text-sm font-bold tracking-widest text-blue-700 lg:hidden">
-                        {step.number}
-                      </span>
                     </div>
 
-                    <span className="hidden font-mono text-xs font-bold tracking-[0.2em] text-blue-700 lg:block">
-                      STEP {step.number}
-                    </span>
                     <h3 className="text-lg font-semibold text-gray-900 md:text-xl">
                       {step.title}
                     </h3>
@@ -150,13 +139,6 @@ function ManufacturingProcess() {
             })}
           </ol>
         </div>
-
-        <p className="mt-10 text-center text-xs font-medium uppercase tracking-[0.18em] text-gray-500">
-          Requirement <span className="px-2 text-blue-600">→</span> Design
-          <span className="px-2 text-blue-600">→</span> Manufacturing
-          <span className="px-2 text-blue-600">→</span> Quality Check
-          <span className="px-2 text-blue-600">→</span> Delivery
-        </p>
       </div>
     </section>
   )
